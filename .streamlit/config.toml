@@ -1,0 +1,81 @@
+[theme]
+base = "dark"
+primaryColor = "#0F766E"
+backgroundColor = "#0A1020"
+secondaryBackgroundColor = "#121C2F"
+codeBackgroundColor = "#121C2F"
+textColor = "#E8EEF8"
+linkColor = "#67E8F9"
+codeTextColor = "#CBD5E1"
+borderColor = "#26364F"
+
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "0.75rem"
+buttonRadius = "0.6rem"
+linkUnderline = false
+paddingTop = "1rem"
+paddingBottom = "2.5rem"
+
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["30px", "22px", "17px", "15px", "14px", "12px"]
+headingFontWeights = [800, 700, 600, 600, 500, 500]
+metricValueFontSize = "1.8rem"
+metricValueFontWeight = 700
+
+greenColor = "#34D399"
+redColor = "#F87171"
+yellowColor = "#FACC15"
+orangeColor = "#FB923C"
+blueColor = "#60A5FA"
+violetColor = "#A78BFA"
+grayColor = "#94A3B8"
+
+chartCategoricalColors = ["#2DD4BF", "#60A5FA", "#A78BFA", "#FBBF24", "#FB7185", "#34D399", "#C084FC", "#94A3B8"]
+
+chartSequentialColors = [
+    "#0B3C49",
+    "#0F5260",
+    "#116A73",
+    "#138178",
+    "#16968A",
+    "#26AE9C",
+    "#42C6AE",
+    "#69D8C2",
+    "#A2E7D7",
+    "#D6F5ED",
+]
+
+chartDivergingColors = [
+    "#115E59",
+    "#0F766E",
+    "#14B8A6",
+    "#5EEAD4",
+    "#99F6E4",
+    "#E2E8F0",
+    "#FED7AA",
+    "#FDBA74",
+    "#FB923C",
+    "#EA580C",
+]
+
+dataframeBorderColor = "#26364F"
+dataframeHeaderBackgroundColor = "#17243A"
+dataframeHeaderTextColor = "#E8EEF8"
+
+[theme.sidebar]
+backgroundColor = "#080D19"
+secondaryBackgroundColor = "#121C2F"
+codeBackgroundColor = "#121C2F"
+textColor = "#E8EEF8"
+codeTextColor = "#CBD5E1"
+linkColor = "#67E8F9"
+borderColor = "#223149"
+primaryColor = "#0F766E"
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
